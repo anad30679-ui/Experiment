@@ -1,0 +1,102 @@
+body {
+    background-color: antiquewhite;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.home {
+    box-shadow: 0 0 10px;
+    border-radius: 10px;
+    background-color: blue;
+}
+
+.box-home {
+    color: white;
+    background-color: blue;
+    border-radius: 10px;
+    justify-content: space-between;
+    align-items: center;
+    display: flex;
+    cursor: help;
+}
+
+.link {
+    position: relative;
+    right: 20px;
+}
+
+.logo {
+    display: flex;
+    cursor: pointer;
+    margin-left: 20px;
+}
+
+.box-logo {
+    transition: all 0.5s ease;
+    box-shadow:none;
+    padding: 5px;
+    border-radius: 6px;
+}
+
+.box-logo:hover {
+    transform: scale(0.9);
+    transition: all 0.5s ease;
+    box-shadow:0 0 0 10px black;
+}
+
+ul {
+    font-weight: bold;
+    display: flex;
+    gap: 30px;
+    list-style: none;
+    flex-wrap: wrap;
+}
+
+a {
+    color: white;
+    text-decoration: none;
+}
+
+.font {
+    color: aliceblue;
+    position: relative;
+    right: 20px;
+    box-shadow: 0 1px 0px ;
+    border-radius: 8px;
+    padding: 8px;
+    transition: all 1.5s ease;
+}
+
+.font:hover {
+    box-shadow: none;
+    transition: all 1.5s ease;
+}
+
+.fa-solid {
+    flex-wrap: wrap;
+    cursor: pointer;
+    transition: all 0.5s ease;
+    border-radius: 6px;
+    padding: 6px;
+    box-shadow: 0 1px 1px;
+}
+
+.fa-solid:hover {
+    transform: scale(1.5);
+    color-interpolation-filters: linearRGB;
+    color: aqua;
+    box-shadow: none;
+    transition: all 0.5s ease;
+}
+
+li {
+    padding: 6px;
+    border-radius: 6px;
+    box-shadow:  0 5px 5px;
+    transition: all 0.5s ease;
+}
+
+li:hover {
+    transition: all 0.5s ease;
+    transform: scale(1.5);
+    box-shadow: none;
+}
